@@ -1,0 +1,501 @@
+CGPA,Projects_Completed,Internships,Certifications,Communication_Skill,Technical_Skill,Aptitude_Score,Attendance_Percentage,Weekly_Coding_Hours,Degree,Specialization,Placement_Status
+3.55,5,2,5,7,8,1,69,10.7,BS Cyber Security,Data Science,Placed
+2.88,5,1,0,1,7,7,93,15.4,BS Computer Science,Cyber Security,Placed
+3.72,3,0,2,8,10,4,56,7.6,BS Computer Science,Data Science,Placed
+3.39,6,1,2,2,10,3,75,11.8,BS Software Engineering,Networking,Placed
+2.19,0,2,4,1,8,1,91,19.3,BS Software Engineering,Networking,Not Placed
+3.95,6,0,0,2,4,9,98,10.4,BS Cyber Security,Web Development,Placed
+3.52,5,3,2,5,6,9,66,18.2,BS Computer Science,Web Development,Placed
+3.57,3,1,0,7,5,9,84,15.9,BS Computer Science,Data Science,Placed
+2.26,5,3,4,5,7,1,63,1.2,BS Software Engineering,AI,Placed
+2.9,3,2,3,2,9,4,60,8.6,BS Cyber Security,AI,Placed
+2.74,1,1,2,2,4,10,71,14.0,BS IT,Web Development,Not Placed
+3.85,5,0,2,9,6,6,95,19.7,BS Cyber Security,Data Science,Placed
+3.29,1,2,0,10,1,2,86,9.2,BS Cyber Security,Data Science,Not Placed
+3.65,2,1,5,8,8,2,77,1.9,BS Cyber Security,Networking,Placed
+2.89,3,0,3,2,5,3,68,11.2,BS Software Engineering,Networking,Not Placed
+2.45,5,3,1,9,5,10,61,2.5,BS Software Engineering,AI,Placed
+3.11,2,1,2,7,6,2,67,15.0,BS Software Engineering,Web Development,Not Placed
+2.13,3,0,4,6,3,10,62,10.2,BS Software Engineering,AI,Not Placed
+3.66,0,1,4,2,6,7,63,14.5,BS Software Engineering,Data Science,Not Placed
+3.26,0,1,2,10,8,10,86,17.4,BS Software Engineering,Data Science,Placed
+3.52,0,3,1,5,4,9,61,12.6,BS IT,Web Development,Placed
+2.71,0,2,3,1,2,4,57,12.2,BS Software Engineering,Web Development,Not Placed
+3.94,6,0,3,3,4,9,79,15.1,BS Cyber Security,Web Development,Placed
+3.79,5,0,3,5,2,2,68,16.8,BS Cyber Security,Cyber Security,Placed
+3.56,5,2,0,1,4,3,75,17.4,BS Software Engineering,Networking,Not Placed
+2.39,0,0,2,4,7,3,61,0.7,BS Computer Science,Data Science,Not Placed
+2.93,0,1,3,5,2,2,64,11.1,BS Software Engineering,Networking,Not Placed
+2.09,1,0,5,10,8,1,75,4.3,BS IT,Data Science,Not Placed
+2.31,3,0,3,1,3,2,86,17.2,BS Computer Science,Networking,Not Placed
+3.37,2,3,2,6,9,2,74,13.0,BS Computer Science,Web Development,Placed
+3.49,3,0,3,10,8,4,79,8.4,BS Software Engineering,Cyber Security,Placed
+3.94,1,0,1,9,3,1,79,3.8,BS Cyber Security,Data Science,Not Placed
+2.65,5,3,0,10,6,1,67,6.8,BS Software Engineering,Data Science,Placed
+2.74,2,0,4,2,2,10,67,14.1,BS IT,Cyber Security,Not Placed
+2.94,0,3,5,9,1,1,74,4.1,BS Computer Science,Web Development,Not Placed
+2.38,5,0,5,10,10,1,56,1.9,BS Software Engineering,AI,Placed
+2.26,6,0,3,4,9,1,86,17.8,BS Computer Science,Networking,Not Placed
+2.95,0,0,0,5,2,2,83,15.3,BS Cyber Security,Web Development,Not Placed
+2.45,3,2,5,6,3,6,69,4.0,BS Cyber Security,Networking,Not Placed
+3.34,5,2,2,5,2,9,72,5.8,BS Cyber Security,Web Development,Placed
+2.87,4,1,1,3,4,8,70,19.4,BS IT,Web Development,Not Placed
+3.67,5,0,5,10,3,6,84,14.2,BS Computer Science,Web Development,Placed
+3.4,2,0,4,10,4,1,89,12.2,BS IT,Web Development,Not Placed
+2.62,2,2,4,4,6,8,59,6.2,BS Cyber Security,Data Science,Placed
+3.66,4,0,1,9,2,1,74,6.0,BS Computer Science,Networking,Not Placed
+3.61,1,2,5,4,9,7,55,0.8,BS Cyber Security,Networking,Placed
+2.77,1,2,2,8,8,5,75,14.6,BS Computer Science,AI,Placed
+2.58,4,3,3,6,8,9,66,0.9,BS Computer Science,Networking,Placed
+3.36,4,1,4,5,2,4,70,0.1,BS Computer Science,AI,Not Placed
+2.28,0,0,3,2,8,7,76,14.6,BS Cyber Security,Web Development,Not Placed
+2.4,3,1,1,7,9,5,69,19.0,BS Software Engineering,Networking,Not Placed
+2.01,2,3,1,4,2,6,73,15.1,BS IT,AI,Not Placed
+3.57,3,2,2,3,8,10,90,9.4,BS Software Engineering,Web Development,Placed
+3.33,6,2,5,2,4,8,92,9.7,BS Software Engineering,Web Development,Placed
+3.41,0,1,4,10,8,5,55,8.7,BS Software Engineering,Cyber Security,Not Placed
+3.56,6,0,2,2,5,5,72,6.5,BS Software Engineering,Cyber Security,Not Placed
+2.92,3,3,4,8,9,8,93,10.4,BS Computer Science,AI,Placed
+3.14,5,3,4,9,2,4,79,8.6,BS IT,Data Science,Placed
+2.28,2,3,2,1,4,2,64,12.0,BS Software Engineering,Data Science,Not Placed
+2.23,2,3,2,6,3,5,82,18.0,BS Computer Science,Web Development,Not Placed
+3.34,5,1,5,6,3,1,61,19.9,BS IT,Networking,Placed
+2.94,4,1,3,4,4,2,56,1.6,BS Computer Science,Data Science,Not Placed
+3.13,1,0,0,7,4,5,84,7.7,BS Cyber Security,Web Development,Not Placed
+3.53,4,3,4,5,2,8,78,3.6,BS Computer Science,AI,Placed
+3.27,5,2,3,5,8,8,89,7.0,BS Computer Science,Web Development,Placed
+3.11,2,1,3,5,6,3,70,5.7,BS Software Engineering,Web Development,Not Placed
+3.12,6,3,4,9,9,5,94,3.5,BS Computer Science,Web Development,Placed
+2.61,4,2,5,7,8,2,74,15.3,BS IT,Web Development,Placed
+2.06,2,3,1,4,2,8,88,9.9,BS IT,AI,Not Placed
+2.87,0,3,2,10,1,3,59,18.4,BS Computer Science,Cyber Security,Not Placed
+2.43,4,0,1,9,5,8,59,0.7,BS Cyber Security,AI,Not Placed
+2.82,1,1,3,10,5,9,91,1.3,BS Software Engineering,Data Science,Not Placed
+3.71,5,2,2,8,3,7,93,8.1,BS Computer Science,Data Science,Placed
+2.47,3,3,2,4,8,4,98,1.6,BS Software Engineering,Data Science,Placed
+2.12,3,0,4,8,6,10,69,5.3,BS Software Engineering,Cyber Security,Not Placed
+2.56,1,1,2,4,8,7,56,19.7,BS Software Engineering,AI,Not Placed
+2.59,4,2,2,3,2,7,100,4.2,BS Software Engineering,Web Development,Not Placed
+3.32,1,3,2,5,9,9,82,4.0,BS Cyber Security,AI,Placed
+3.11,2,0,1,10,3,9,66,11.5,BS IT,Networking,Not Placed
+3.57,5,2,0,6,5,1,90,10.0,BS IT,Data Science,Placed
+3.33,6,1,4,4,5,9,96,11.6,BS Software Engineering,Cyber Security,Placed
+2.81,6,0,0,5,9,8,68,7.5,BS Cyber Security,Web Development,Placed
+3.63,6,2,1,3,3,3,90,16.5,BS Software Engineering,Web Development,Placed
+2.33,3,1,4,7,3,4,91,2.8,BS Computer Science,Cyber Security,Not Placed
+2.05,1,2,0,4,4,8,78,8.6,BS IT,Data Science,Not Placed
+2.18,5,1,3,6,4,3,84,13.8,BS Software Engineering,Data Science,Not Placed
+3.44,5,3,4,4,2,5,67,17.4,BS Computer Science,Networking,Placed
+2.92,6,0,3,4,2,7,97,7.4,BS Cyber Security,Networking,Not Placed
+2.32,4,3,1,10,3,7,100,11.4,BS Cyber Security,Web Development,Placed
+3.0,0,0,0,4,5,10,100,1.4,BS Cyber Security,Data Science,Not Placed
+2.3,3,2,5,1,4,2,88,3.4,BS Computer Science,Web Development,Not Placed
+3.39,3,1,1,4,4,3,56,1.4,BS Software Engineering,Cyber Security,Not Placed
+2.89,5,1,4,6,8,10,71,14.6,BS Software Engineering,AI,Placed
+2.76,2,0,1,1,3,6,75,5.8,BS Software Engineering,Networking,Not Placed
+2.6,2,2,0,4,10,3,99,14.5,BS Cyber Security,Web Development,Not Placed
+3.26,0,0,4,2,8,3,80,1.3,BS IT,Data Science,Not Placed
+2.72,5,2,5,6,2,4,79,17.3,BS Software Engineering,Data Science,Not Placed
+2.18,5,2,5,8,4,6,61,16.7,BS Software Engineering,Cyber Security,Placed
+2.24,0,3,4,10,2,3,91,1.8,BS Cyber Security,Data Science,Not Placed
+3.92,3,2,1,4,3,7,70,0.5,BS Cyber Security,Web Development,Not Placed
+3.82,3,1,5,9,4,5,59,1.1,BS IT,Web Development,Placed
+3.4,3,2,4,3,2,7,100,17.1,BS Cyber Security,Cyber Security,Placed
+2.53,6,3,1,8,1,2,63,4.7,BS Computer Science,Networking,Not Placed
+3.94,1,1,0,6,5,7,55,11.0,BS IT,AI,Not Placed
+3.56,2,0,5,8,8,10,58,8.5,BS Software Engineering,Cyber Security,Placed
+3.43,1,3,1,8,4,2,75,15.9,BS Computer Science,Data Science,Placed
+2.9,1,0,4,6,9,4,59,9.8,BS IT,AI,Not Placed
+2.54,6,2,0,3,4,7,93,10.0,BS Software Engineering,Data Science,Not Placed
+2.19,6,0,1,6,10,7,78,19.8,BS Software Engineering,Data Science,Placed
+3.81,0,0,1,9,3,7,69,3.0,BS Computer Science,Data Science,Not Placed
+2.91,4,3,1,10,6,6,55,16.6,BS IT,Cyber Security,Placed
+2.4,1,0,4,10,8,7,77,1.0,BS Computer Science,Networking,Not Placed
+2.61,1,2,5,2,1,7,61,9.6,BS Software Engineering,Networking,Not Placed
+3.16,2,2,5,6,10,1,99,17.7,BS IT,Data Science,Placed
+2.35,1,0,4,2,4,8,68,13.3,BS Software Engineering,AI,Not Placed
+3.71,3,0,1,7,5,5,76,13.7,BS Software Engineering,AI,Not Placed
+3.52,6,3,5,10,7,1,55,5.3,BS Cyber Security,Cyber Security,Placed
+3.44,4,2,3,1,7,5,61,8.4,BS Computer Science,Web Development,Placed
+2.86,5,0,3,7,1,5,64,7.3,BS Cyber Security,Networking,Not Placed
+3.25,3,3,4,10,9,1,57,10.4,BS Computer Science,Web Development,Placed
+3.17,0,1,4,9,7,10,88,9.2,BS Computer Science,Web Development,Placed
+3.3,0,0,5,4,10,3,98,6.5,BS Computer Science,Networking,Not Placed
+2.17,1,3,3,2,5,4,100,6.1,BS Computer Science,Cyber Security,Not Placed
+2.83,1,0,3,10,7,5,67,5.0,BS Cyber Security,Networking,Not Placed
+2.08,5,2,4,10,5,9,91,7.3,BS Computer Science,AI,Placed
+2.99,5,3,1,6,9,8,78,3.0,BS Software Engineering,Web Development,Placed
+2.66,5,2,1,10,9,8,57,17.4,BS IT,AI,Placed
+2.29,4,2,3,1,10,3,59,12.0,BS Computer Science,Cyber Security,Placed
+2.21,3,1,0,7,6,9,80,2.7,BS IT,Web Development,Not Placed
+3.18,4,0,1,1,8,9,74,13.9,BS Computer Science,Web Development,Placed
+2.34,2,2,4,10,4,5,55,17.0,BS IT,AI,Not Placed
+3.85,4,3,5,7,5,6,97,4.8,BS Software Engineering,Networking,Placed
+3.16,5,0,3,10,8,1,88,3.0,BS Software Engineering,Cyber Security,Placed
+2.69,5,3,2,6,1,8,78,0.2,BS IT,Networking,Not Placed
+3.18,4,1,2,1,8,10,100,0.9,BS Cyber Security,Data Science,Placed
+2.05,0,2,4,1,1,5,99,15.2,BS Software Engineering,AI,Not Placed
+3.92,5,0,3,4,6,6,99,19.7,BS IT,AI,Placed
+2.96,2,2,0,8,5,5,66,0.9,BS IT,Data Science,Not Placed
+3.57,5,0,3,2,5,1,95,15.0,BS Computer Science,AI,Not Placed
+2.17,3,1,2,9,5,7,78,1.4,BS Cyber Security,Networking,Not Placed
+2.97,6,2,4,3,5,8,88,11.8,BS Cyber Security,Web Development,Placed
+2.98,2,0,5,5,5,10,94,15.1,BS IT,AI,Not Placed
+3.88,6,1,5,3,5,10,62,7.2,BS Software Engineering,Networking,Placed
+3.14,5,2,3,5,6,5,75,0.2,BS Software Engineering,Cyber Security,Placed
+2.95,2,0,2,5,8,10,60,11.9,BS Software Engineering,AI,Placed
+2.53,3,1,2,1,6,6,67,19.8,BS Computer Science,Cyber Security,Not Placed
+2.66,3,1,1,6,7,7,74,5.2,BS Cyber Security,Networking,Not Placed
+3.04,5,2,5,8,9,7,94,3.8,BS Cyber Security,Data Science,Placed
+2.88,4,3,5,10,10,10,94,2.5,BS Cyber Security,AI,Placed
+2.04,5,3,5,4,2,8,72,11.1,BS Cyber Security,Cyber Security,Placed
+3.65,2,0,1,9,8,2,70,11.9,BS Cyber Security,AI,Not Placed
+3.79,3,0,1,9,3,1,79,15.8,BS Software Engineering,Cyber Security,Not Placed
+2.28,3,0,5,10,2,5,96,15.1,BS Computer Science,Data Science,Not Placed
+3.11,6,2,3,4,8,6,99,17.9,BS IT,Web Development,Placed
+2.22,2,0,4,9,1,7,65,16.1,BS Computer Science,AI,Not Placed
+3.34,4,0,2,6,9,5,63,4.9,BS Computer Science,Data Science,Placed
+2.56,0,3,2,1,8,6,87,11.1,BS Cyber Security,AI,Not Placed
+3.32,5,3,3,3,10,10,68,5.9,BS Cyber Security,Data Science,Placed
+3.45,2,3,4,7,7,4,64,6.6,BS Software Engineering,Data Science,Placed
+3.54,2,1,2,2,9,5,56,18.6,BS Software Engineering,Web Development,Placed
+2.22,4,2,4,5,2,6,73,13.6,BS Computer Science,Web Development,Not Placed
+3.83,3,2,1,8,9,5,73,19.5,BS Computer Science,Web Development,Placed
+2.46,5,0,2,2,2,10,80,8.3,BS Cyber Security,Web Development,Not Placed
+2.07,3,2,5,5,4,10,64,10.7,BS IT,AI,Not Placed
+3.11,3,2,5,3,2,6,87,9.7,BS Software Engineering,Web Development,Not Placed
+2.74,0,1,5,6,5,5,86,2.1,BS IT,Data Science,Not Placed
+3.66,0,3,1,3,8,6,76,4.7,BS Computer Science,Web Development,Placed
+3.62,2,2,5,10,3,2,63,10.6,BS Cyber Security,Data Science,Placed
+2.63,6,2,5,1,9,5,78,1.3,BS Cyber Security,Cyber Security,Placed
+3.91,6,2,5,10,7,3,86,18.6,BS Software Engineering,Data Science,Placed
+2.58,4,3,0,8,7,2,72,2.5,BS IT,Networking,Not Placed
+3.03,4,2,4,9,10,1,67,4.0,BS Software Engineering,Web Development,Placed
+2.51,2,1,5,9,5,6,78,15.3,BS Cyber Security,Cyber Security,Not Placed
+3.87,1,3,4,2,4,1,71,1.9,BS Software Engineering,Web Development,Placed
+2.33,0,2,1,10,10,7,73,18.0,BS IT,Networking,Not Placed
+2.09,2,3,4,6,6,5,71,14.5,BS IT,Networking,Not Placed
+2.87,2,0,0,10,7,4,68,1.4,BS Software Engineering,Data Science,Not Placed
+3.98,1,1,2,9,3,8,87,13.8,BS IT,Networking,Placed
+3.78,1,3,3,6,3,6,76,12.6,BS Software Engineering,Data Science,Placed
+3.5,0,2,2,4,2,8,76,15.1,BS Computer Science,Cyber Security,Not Placed
+3.78,4,3,4,2,3,8,85,16.6,BS Computer Science,Web Development,Placed
+3.79,6,0,1,2,2,1,71,14.4,BS Cyber Security,Cyber Security,Not Placed
+3.04,4,0,3,4,8,3,59,11.7,BS IT,AI,Not Placed
+2.63,3,3,3,9,1,6,94,6.4,BS IT,Cyber Security,Not Placed
+3.54,2,1,3,6,7,10,57,13.9,BS Software Engineering,AI,Placed
+3.32,2,2,1,5,10,2,81,19.1,BS IT,Cyber Security,Placed
+2.75,0,1,1,3,8,2,67,11.8,BS Cyber Security,Web Development,Not Placed
+2.19,4,1,1,6,5,10,64,13.3,BS Computer Science,Cyber Security,Not Placed
+3.49,3,3,2,7,1,10,56,8.7,BS Cyber Security,AI,Placed
+2.52,0,0,3,10,9,2,96,15.1,BS Computer Science,Networking,Not Placed
+3.87,2,3,2,8,1,5,74,20.0,BS IT,Cyber Security,Not Placed
+2.48,1,3,2,7,7,7,70,3.2,BS Software Engineering,AI,Not Placed
+2.25,1,2,1,10,7,2,89,4.0,BS Cyber Security,Web Development,Not Placed
+3.66,4,1,1,5,2,4,56,10.8,BS Computer Science,AI,Not Placed
+2.31,3,0,3,10,8,4,80,9.6,BS Software Engineering,Web Development,Not Placed
+2.36,4,2,4,4,2,7,77,11.4,BS Computer Science,Web Development,Not Placed
+3.2,4,1,1,2,3,4,80,1.0,BS Computer Science,Data Science,Not Placed
+3.75,6,0,5,5,9,5,60,8.1,BS Cyber Security,Web Development,Placed
+2.39,5,1,3,2,10,3,98,11.7,BS Software Engineering,AI,Not Placed
+2.62,4,3,1,2,3,8,65,11.7,BS IT,AI,Not Placed
+3.55,6,1,2,9,10,2,86,13.1,BS Software Engineering,Cyber Security,Placed
+3.94,3,0,0,8,10,3,89,14.4,BS IT,Cyber Security,Placed
+3.0,6,2,0,3,8,3,70,12.8,BS IT,Web Development,Placed
+2.29,5,0,2,9,2,10,61,15.8,BS IT,AI,Not Placed
+2.03,4,3,2,1,3,10,68,12.5,BS IT,AI,Not Placed
+2.46,6,3,4,3,7,6,92,10.8,BS Cyber Security,Cyber Security,Placed
+2.26,3,3,0,8,10,2,96,12.1,BS IT,Data Science,Placed
+3.36,5,3,5,4,9,8,98,2.0,BS IT,Data Science,Placed
+2.24,1,0,1,8,5,5,65,5.5,BS Software Engineering,Web Development,Not Placed
+3.01,6,0,0,9,3,9,82,10.5,BS Cyber Security,Data Science,Placed
+3.39,4,1,4,1,10,4,61,17.5,BS IT,AI,Placed
+3.16,5,1,4,1,3,10,87,13.6,BS Cyber Security,Data Science,Placed
+2.4,3,3,3,10,4,9,74,1.8,BS IT,Networking,Placed
+3.61,6,2,0,6,10,3,87,11.8,BS Software Engineering,Web Development,Placed
+3.43,0,2,0,6,6,8,86,4.4,BS Cyber Security,Data Science,Not Placed
+3.48,0,3,2,5,3,3,100,14.7,BS IT,Data Science,Not Placed
+2.26,3,2,2,5,1,4,77,16.5,BS Computer Science,Networking,Not Placed
+2.25,5,1,5,7,5,3,70,11.9,BS Software Engineering,AI,Not Placed
+3.86,5,1,1,6,10,7,79,11.8,BS Computer Science,AI,Placed
+2.8,3,2,1,2,5,3,62,6.8,BS IT,Cyber Security,Not Placed
+2.6,4,0,5,7,7,7,60,8.9,BS Cyber Security,Web Development,Placed
+2.98,3,2,0,7,3,6,78,17.3,BS IT,Web Development,Not Placed
+3.33,6,2,0,2,8,8,92,14.5,BS Software Engineering,Data Science,Placed
+3.91,4,2,2,4,8,10,79,10.4,BS Software Engineering,Web Development,Placed
+2.57,2,2,2,8,7,1,90,7.4,BS Computer Science,Web Development,Not Placed
+3.85,6,3,3,7,8,10,63,1.0,BS IT,Data Science,Placed
+2.05,0,3,5,2,6,2,75,2.9,BS Software Engineering,Networking,Not Placed
+3.11,6,2,5,1,4,6,83,3.9,BS Computer Science,Data Science,Placed
+3.27,1,1,1,6,8,4,70,7.5,BS IT,AI,Not Placed
+2.21,2,0,5,5,9,7,55,18.9,BS IT,Networking,Not Placed
+2.28,5,3,3,10,9,8,58,10.1,BS Cyber Security,Networking,Placed
+2.84,5,3,0,6,3,9,97,4.7,BS Computer Science,Data Science,Placed
+3.93,6,2,5,10,7,5,82,2.1,BS Cyber Security,AI,Placed
+3.19,5,3,0,3,1,10,67,6.8,BS IT,AI,Placed
+3.87,4,3,3,5,6,4,66,16.3,BS Software Engineering,Data Science,Placed
+3.61,2,3,4,2,6,3,56,7.7,BS Software Engineering,Data Science,Not Placed
+2.93,0,2,1,6,4,4,98,15.5,BS IT,Cyber Security,Not Placed
+3.57,0,0,1,2,10,6,59,16.1,BS Cyber Security,Web Development,Not Placed
+2.04,2,0,2,5,9,7,89,2.2,BS Computer Science,Cyber Security,Not Placed
+2.22,0,0,5,4,1,9,66,12.2,BS Computer Science,Web Development,Not Placed
+3.66,3,1,1,2,3,3,70,19.2,BS Cyber Security,Data Science,Not Placed
+3.59,5,2,3,1,3,4,67,8.0,BS Software Engineering,AI,Placed
+2.47,6,1,2,6,9,10,92,1.0,BS Cyber Security,Cyber Security,Placed
+3.06,3,0,0,10,6,5,56,18.5,BS IT,Web Development,Not Placed
+3.21,6,0,4,2,8,3,71,17.7,BS Computer Science,Cyber Security,Placed
+3.74,6,3,4,5,9,10,67,10.4,BS Computer Science,Web Development,Placed
+3.21,6,3,3,3,8,5,67,11.0,BS IT,Data Science,Placed
+2.83,3,1,1,9,1,10,63,4.2,BS Computer Science,Networking,Not Placed
+2.75,2,3,0,5,2,10,96,16.4,BS Cyber Security,AI,Not Placed
+2.85,6,2,2,10,4,10,72,10.0,BS Computer Science,AI,Placed
+3.3,1,3,3,3,4,6,74,0.7,BS Cyber Security,Data Science,Placed
+3.73,2,3,3,1,8,8,72,13.7,BS Computer Science,AI,Placed
+2.91,0,2,1,6,2,10,100,19.0,BS Computer Science,Web Development,Not Placed
+2.5,5,1,3,7,4,3,70,16.6,BS IT,Networking,Placed
+2.47,4,2,1,10,3,1,70,5.5,BS Computer Science,Web Development,Not Placed
+3.49,0,1,4,9,2,4,70,1.1,BS IT,AI,Not Placed
+3.63,1,1,4,9,2,7,70,18.8,BS IT,Data Science,Placed
+2.21,3,2,3,7,2,6,59,18.7,BS Software Engineering,Data Science,Not Placed
+2.13,3,2,0,4,6,1,82,10.6,BS Software Engineering,Data Science,Not Placed
+3.19,5,2,5,5,5,6,56,12.8,BS Computer Science,Cyber Security,Placed
+2.29,1,1,0,2,5,2,65,9.3,BS Computer Science,AI,Not Placed
+3.65,6,1,5,5,5,6,64,8.4,BS Computer Science,Networking,Placed
+2.62,3,0,0,4,8,6,68,2.4,BS Computer Science,Web Development,Not Placed
+2.29,5,2,3,1,9,7,89,1.9,BS Computer Science,Cyber Security,Placed
+3.84,1,2,0,3,6,5,82,4.7,BS IT,Networking,Placed
+2.33,0,3,0,6,7,5,100,16.7,BS Software Engineering,AI,Placed
+2.57,0,2,4,4,8,7,71,2.9,BS IT,Data Science,Not Placed
+2.31,2,1,4,10,7,8,97,4.5,BS IT,AI,Placed
+2.23,6,0,0,5,2,9,57,11.0,BS IT,Web Development,Not Placed
+2.04,0,0,5,10,10,4,78,4.3,BS Software Engineering,Data Science,Not Placed
+2.11,2,1,1,7,2,5,91,3.3,BS IT,Networking,Not Placed
+2.35,0,1,1,1,5,4,79,11.3,BS Computer Science,Data Science,Not Placed
+2.11,6,1,1,3,7,6,97,7.4,BS IT,Networking,Placed
+3.18,4,1,2,8,5,2,69,12.5,BS Computer Science,Cyber Security,Not Placed
+3.36,5,3,1,6,3,5,56,18.2,BS IT,Networking,Placed
+2.79,4,0,2,4,10,2,90,3.0,BS Cyber Security,AI,Not Placed
+2.64,4,1,1,6,1,6,58,18.3,BS IT,AI,Not Placed
+3.01,5,0,0,10,3,9,90,18.0,BS Computer Science,Data Science,Placed
+3.75,0,1,2,4,10,10,88,16.6,BS Software Engineering,AI,Placed
+3.7,6,2,4,1,8,5,93,12.6,BS Computer Science,Web Development,Placed
+2.09,5,0,4,4,1,1,77,12.4,BS Computer Science,AI,Not Placed
+2.36,5,1,2,10,8,3,96,12.8,BS Computer Science,Web Development,Placed
+2.47,2,0,1,8,10,2,62,13.8,BS Cyber Security,Networking,Not Placed
+2.5,5,3,4,9,1,8,74,0.3,BS Cyber Security,AI,Placed
+3.14,2,2,4,10,5,10,60,19.2,BS Software Engineering,Networking,Placed
+2.83,0,0,4,2,5,6,90,11.7,BS Software Engineering,Cyber Security,Not Placed
+2.1,6,0,5,3,2,2,87,15.6,BS Software Engineering,AI,Not Placed
+2.75,1,0,4,1,3,1,92,7.5,BS Software Engineering,AI,Not Placed
+3.05,0,1,5,1,2,10,90,0.2,BS Software Engineering,Web Development,Not Placed
+2.2,4,3,2,9,2,4,69,10.2,BS Cyber Security,Cyber Security,Not Placed
+3.67,1,2,2,10,5,2,58,10.1,BS Software Engineering,Networking,Placed
+2.1,6,3,1,2,5,2,97,8.7,BS Computer Science,Data Science,Placed
+3.85,3,1,1,8,3,3,77,6.8,BS IT,AI,Not Placed
+2.2,0,1,4,6,3,7,59,5.0,BS Cyber Security,Data Science,Not Placed
+3.69,6,1,4,1,2,9,97,10.6,BS IT,AI,Placed
+3.81,3,0,4,10,8,3,100,7.5,BS Computer Science,Data Science,Placed
+3.96,1,3,1,9,3,7,75,19.4,BS Cyber Security,AI,Placed
+3.6,4,0,2,6,10,1,90,3.5,BS Software Engineering,Cyber Security,Placed
+3.56,3,1,1,8,6,1,56,6.4,BS Software Engineering,Web Development,Not Placed
+3.28,0,2,5,4,9,1,59,5.9,BS IT,AI,Not Placed
+3.56,5,0,1,8,7,10,67,10.9,BS Computer Science,Web Development,Placed
+2.27,2,1,0,5,3,6,85,10.0,BS IT,AI,Not Placed
+3.07,4,1,3,10,7,9,61,12.9,BS IT,AI,Placed
+3.03,6,1,5,1,3,1,56,19.0,BS Cyber Security,Networking,Placed
+3.72,4,0,5,2,2,1,85,5.7,BS IT,Web Development,Not Placed
+2.93,4,0,0,10,3,9,90,13.9,BS Computer Science,Web Development,Not Placed
+2.77,1,0,1,3,3,2,89,0.5,BS IT,Cyber Security,Not Placed
+3.28,1,1,0,4,2,2,91,5.2,BS Cyber Security,AI,Not Placed
+2.53,2,0,1,8,1,6,91,9.3,BS IT,Web Development,Not Placed
+2.28,5,3,3,2,10,7,82,0.6,BS IT,AI,Placed
+2.96,3,0,1,6,6,3,78,12.4,BS Software Engineering,Networking,Not Placed
+2.83,2,2,0,3,5,5,94,13.6,BS Software Engineering,Web Development,Not Placed
+2.47,5,2,3,2,10,7,71,14.9,BS IT,AI,Placed
+2.74,5,1,0,10,3,5,59,10.3,BS Cyber Security,AI,Not Placed
+2.73,6,3,1,2,5,4,89,12.1,BS Software Engineering,Cyber Security,Placed
+2.65,2,0,0,1,9,1,67,7.9,BS Computer Science,AI,Not Placed
+2.76,4,0,0,7,7,5,100,0.8,BS IT,Data Science,Not Placed
+3.37,4,1,2,9,4,9,74,2.0,BS Cyber Security,Cyber Security,Placed
+2.59,3,0,5,2,3,7,94,13.1,BS IT,Networking,Not Placed
+3.9,2,1,4,8,1,9,56,19.9,BS Software Engineering,Web Development,Placed
+3.83,0,1,0,6,1,2,85,0.3,BS Software Engineering,Data Science,Not Placed
+2.96,1,3,0,9,2,1,75,11.2,BS Software Engineering,Cyber Security,Not Placed
+2.66,3,1,2,2,8,6,76,15.0,BS Cyber Security,AI,Placed
+3.07,6,3,3,10,7,2,67,16.5,BS Computer Science,Cyber Security,Placed
+3.7,6,3,4,7,5,6,99,10.9,BS Software Engineering,Cyber Security,Placed
+3.31,1,3,4,9,8,10,73,12.4,BS Software Engineering,AI,Placed
+3.61,4,0,2,4,2,4,94,13.9,BS Computer Science,AI,Not Placed
+3.07,0,3,1,10,3,6,74,17.2,BS Software Engineering,Data Science,Not Placed
+3.27,4,2,0,7,4,7,57,2.4,BS Computer Science,AI,Not Placed
+2.58,2,3,0,2,10,2,95,18.5,BS IT,Data Science,Placed
+3.47,3,1,0,10,7,9,63,0.5,BS IT,AI,Placed
+2.4,5,3,5,8,9,3,67,16.7,BS Computer Science,Data Science,Placed
+3.39,2,2,1,4,3,9,94,1.5,BS Cyber Security,Web Development,Placed
+3.72,5,0,4,6,9,7,96,3.9,BS Computer Science,AI,Placed
+2.26,3,1,3,4,1,2,97,0.1,BS IT,AI,Not Placed
+3.23,6,0,3,6,3,8,74,8.9,BS Cyber Security,AI,Placed
+2.19,4,3,2,10,6,2,89,6.7,BS Cyber Security,Networking,Not Placed
+3.45,2,1,4,9,1,6,70,3.3,BS Computer Science,AI,Not Placed
+2.17,5,0,0,3,9,10,89,9.0,BS IT,Cyber Security,Placed
+3.87,2,2,0,10,9,10,78,8.0,BS Software Engineering,Data Science,Placed
+2.27,3,1,2,5,6,9,57,15.4,BS Cyber Security,Web Development,Not Placed
+3.92,0,0,2,8,4,5,74,17.9,BS Cyber Security,Cyber Security,Not Placed
+3.6,0,3,3,8,1,6,76,13.1,BS Software Engineering,Data Science,Not Placed
+3.19,4,3,4,5,7,4,66,2.5,BS Computer Science,Data Science,Placed
+3.57,1,2,3,5,6,10,72,5.9,BS Cyber Security,AI,Placed
+3.59,6,2,1,5,8,5,78,18.3,BS Computer Science,Data Science,Placed
+3.89,5,1,1,9,7,8,57,1.8,BS Computer Science,Networking,Placed
+2.51,4,2,4,4,2,4,61,8.1,BS Software Engineering,Cyber Security,Not Placed
+3.18,5,2,1,3,2,8,90,18.9,BS Software Engineering,Networking,Not Placed
+2.19,4,0,3,4,8,3,71,19.0,BS Computer Science,Data Science,Not Placed
+3.23,0,0,3,2,2,8,82,8.2,BS Computer Science,Web Development,Not Placed
+2.34,2,1,4,4,10,1,81,13.3,BS Software Engineering,AI,Not Placed
+3.13,3,1,4,2,2,2,80,9.1,BS IT,AI,Not Placed
+3.14,6,0,2,1,8,4,74,15.1,BS Software Engineering,Cyber Security,Not Placed
+2.93,1,0,1,8,10,5,77,0.6,BS IT,Data Science,Not Placed
+3.05,3,3,2,1,5,8,92,2.9,BS Software Engineering,Web Development,Placed
+3.53,2,1,2,6,1,4,99,12.3,BS IT,Data Science,Not Placed
+3.6,0,2,1,8,9,1,66,4.7,BS IT,AI,Placed
+2.98,0,2,3,8,2,4,85,13.3,BS IT,AI,Not Placed
+3.2,2,2,1,5,6,5,99,7.0,BS Software Engineering,Networking,Placed
+3.86,0,2,3,2,10,6,55,17.7,BS Software Engineering,Data Science,Placed
+2.24,0,1,4,10,8,7,91,16.4,BS Software Engineering,Cyber Security,Not Placed
+2.23,2,3,5,9,1,3,77,9.9,BS Software Engineering,Data Science,Not Placed
+2.18,1,1,0,7,9,7,99,15.5,BS Computer Science,Web Development,Not Placed
+3.32,3,3,4,1,2,7,81,5.4,BS Cyber Security,Cyber Security,Not Placed
+2.84,0,1,0,1,8,8,93,9.9,BS Software Engineering,Networking,Not Placed
+3.55,2,0,2,4,7,6,62,3.9,BS Software Engineering,Cyber Security,Not Placed
+3.34,3,3,1,2,3,9,61,17.2,BS Cyber Security,AI,Placed
+2.67,6,0,0,9,5,3,97,16.5,BS Cyber Security,AI,Not Placed
+3.8,4,3,1,3,2,8,79,18.0,BS Software Engineering,AI,Placed
+3.53,6,0,0,3,10,1,80,17.5,BS Cyber Security,Cyber Security,Placed
+2.54,2,0,4,10,3,2,62,19.2,BS IT,AI,Not Placed
+2.73,3,2,0,9,4,9,65,4.6,BS Software Engineering,Cyber Security,Placed
+2.63,2,3,2,3,6,5,92,18.6,BS IT,Data Science,Not Placed
+2.32,6,1,4,4,7,7,68,11.4,BS Software Engineering,AI,Placed
+2.3,6,0,5,6,6,7,81,8.4,BS Computer Science,Cyber Security,Not Placed
+3.87,6,0,5,7,6,7,69,11.2,BS Cyber Security,AI,Placed
+2.88,5,3,0,10,6,3,67,6.9,BS Computer Science,AI,Placed
+2.77,3,2,5,9,9,2,62,5.8,BS Software Engineering,Networking,Not Placed
+3.46,3,0,3,10,4,1,97,4.8,BS Computer Science,Web Development,Not Placed
+3.11,6,1,1,1,9,9,98,1.6,BS Computer Science,Web Development,Placed
+3.87,1,1,2,3,8,3,60,9.9,BS Cyber Security,AI,Not Placed
+3.56,2,0,5,6,10,6,71,17.8,BS Cyber Security,Data Science,Placed
+2.96,6,3,2,1,10,5,80,12.6,BS Computer Science,AI,Placed
+2.75,2,2,1,4,8,2,72,10.4,BS Computer Science,Web Development,Not Placed
+3.97,1,0,5,2,3,5,88,8.6,BS Cyber Security,Networking,Not Placed
+3.44,3,2,5,10,8,1,66,9.3,BS Cyber Security,Networking,Placed
+3.9,2,1,5,1,8,2,57,4.2,BS Computer Science,Data Science,Not Placed
+2.24,6,0,5,2,3,2,70,16.5,BS Software Engineering,Web Development,Not Placed
+3.7,6,1,5,2,7,9,82,4.0,BS IT,Data Science,Placed
+3.27,2,0,2,2,3,6,63,14.3,BS Software Engineering,Data Science,Not Placed
+2.24,3,0,1,6,6,10,92,15.2,BS IT,Web Development,Not Placed
+3.18,6,3,3,4,8,5,55,11.5,BS Computer Science,Web Development,Placed
+3.37,5,2,1,10,2,3,58,17.3,BS IT,Networking,Placed
+2.02,1,0,2,3,4,7,78,5.8,BS Software Engineering,Networking,Not Placed
+2.91,4,3,3,6,8,10,78,17.6,BS Cyber Security,AI,Placed
+3.65,4,2,5,7,5,6,68,14.6,BS Computer Science,Networking,Placed
+2.59,4,3,1,7,10,1,66,16.0,BS Cyber Security,AI,Placed
+2.92,0,2,1,8,1,4,58,13.3,BS Software Engineering,Networking,Not Placed
+2.88,2,1,4,3,8,10,85,16.9,BS Cyber Security,Cyber Security,Placed
+2.6,5,2,0,6,9,6,72,19.9,BS Cyber Security,Networking,Placed
+3.84,1,2,3,9,10,10,60,8.4,BS Computer Science,Data Science,Placed
+3.56,2,2,4,9,2,6,73,16.3,BS Computer Science,Web Development,Placed
+2.22,2,0,3,7,10,1,98,14.9,BS Cyber Security,Cyber Security,Not Placed
+3.99,1,1,2,7,4,9,67,9.1,BS Computer Science,Cyber Security,Not Placed
+3.76,1,0,4,9,4,8,96,18.5,BS Computer Science,Cyber Security,Placed
+2.57,2,1,2,7,4,8,66,7.9,BS IT,Data Science,Not Placed
+3.67,6,0,4,10,7,10,63,11.3,BS Cyber Security,Data Science,Placed
+2.21,0,0,2,2,7,2,66,2.1,BS Cyber Security,Networking,Not Placed
+4.0,1,3,0,4,5,10,69,4.5,BS Software Engineering,Cyber Security,Placed
+3.33,0,0,3,2,1,3,60,16.8,BS Computer Science,Cyber Security,Not Placed
+3.3,3,3,0,1,10,10,82,7.9,BS IT,Networking,Placed
+2.18,1,0,5,5,3,2,70,7.9,BS Software Engineering,AI,Not Placed
+3.79,5,3,3,3,1,6,88,4.9,BS Computer Science,AI,Placed
+2.06,4,1,2,5,6,8,77,9.8,BS Software Engineering,Web Development,Not Placed
+2.48,5,2,2,5,5,1,75,16.1,BS Computer Science,AI,Not Placed
+2.29,4,1,3,7,7,1,76,17.9,BS IT,Web Development,Not Placed
+3.55,3,1,1,10,9,9,62,1.4,BS Computer Science,AI,Placed
+2.4,6,1,1,9,1,1,87,11.5,BS Software Engineering,Cyber Security,Not Placed
+3.82,3,2,2,4,3,7,59,9.3,BS Cyber Security,AI,Placed
+3.31,6,1,1,4,6,10,88,12.3,BS Computer Science,Data Science,Placed
+2.07,6,2,4,8,8,7,100,8.9,BS Cyber Security,Web Development,Placed
+2.01,4,3,0,2,7,5,90,8.0,BS Software Engineering,AI,Not Placed
+2.1,4,1,4,6,4,5,75,9.4,BS Cyber Security,Data Science,Not Placed
+3.21,1,1,2,5,7,7,69,11.6,BS Cyber Security,Cyber Security,Placed
+3.6,5,0,3,2,10,6,95,10.0,BS Computer Science,Data Science,Placed
+2.48,4,1,0,7,5,6,66,9.4,BS Software Engineering,Cyber Security,Placed
+3.7,6,0,2,4,9,2,77,16.4,BS Software Engineering,Networking,Placed
+2.11,1,0,4,2,8,7,90,14.9,BS Computer Science,Data Science,Not Placed
+3.6,5,3,1,7,4,8,97,6.8,BS IT,AI,Placed
+3.86,3,0,0,2,3,8,97,16.0,BS Cyber Security,Cyber Security,Not Placed
+3.54,1,1,3,7,8,1,59,17.1,BS Software Engineering,Data Science,Not Placed
+3.4,1,3,0,2,3,8,96,3.1,BS IT,Web Development,Placed
+3.68,3,3,1,5,4,8,60,11.7,BS IT,Web Development,Placed
+2.08,2,0,2,9,3,2,81,5.7,BS Cyber Security,Data Science,Not Placed
+2.4,0,0,3,3,7,9,97,14.8,BS IT,AI,Not Placed
+2.25,2,1,3,8,3,6,85,4.8,BS Computer Science,Cyber Security,Not Placed
+3.01,4,2,4,8,7,5,98,13.4,BS Software Engineering,Web Development,Placed
+3.49,2,3,5,10,10,8,70,5.1,BS Cyber Security,AI,Placed
+3.26,6,0,0,2,9,6,69,10.2,BS Computer Science,Web Development,Not Placed
+3.7,5,0,2,8,10,6,70,19.0,BS IT,Cyber Security,Placed
+2.31,3,1,0,10,1,4,71,7.6,BS IT,Web Development,Not Placed
+3.47,6,3,0,8,5,10,86,17.5,BS Computer Science,Networking,Placed
+2.39,3,0,1,2,3,10,75,19.7,BS Software Engineering,Cyber Security,Not Placed
+2.54,0,1,3,9,10,2,88,17.5,BS IT,AI,Not Placed
+3.42,0,0,5,2,8,8,74,3.3,BS Computer Science,Data Science,Not Placed
+3.96,6,0,4,6,4,1,69,16.4,BS IT,Web Development,Placed
+3.22,6,3,3,5,6,4,63,0.6,BS Cyber Security,Data Science,Placed
+2.11,5,0,4,6,7,10,80,7.9,BS Cyber Security,AI,Placed
+3.23,0,1,1,6,5,2,96,17.4,BS Software Engineering,AI,Not Placed
+2.08,2,3,5,1,5,4,94,13.8,BS IT,Data Science,Placed
+3.77,0,2,5,6,1,3,66,10.7,BS Cyber Security,Cyber Security,Not Placed
+3.42,0,0,0,10,5,8,76,7.8,BS Computer Science,Cyber Security,Not Placed
+2.35,1,1,2,5,4,5,87,16.2,BS Software Engineering,Data Science,Not Placed
+2.18,4,3,4,3,9,6,83,14.2,BS Software Engineering,Networking,Placed
+2.37,0,1,2,10,9,10,58,9.4,BS Software Engineering,AI,Placed
+3.96,6,2,5,1,8,6,82,17.8,BS Computer Science,Web Development,Placed
+2.92,3,2,5,5,1,8,56,4.6,BS Software Engineering,Data Science,Not Placed
+3.57,1,2,2,6,9,1,60,3.4,BS Software Engineering,Web Development,Placed
+3.27,3,0,0,5,4,3,85,12.9,BS Cyber Security,Networking,Not Placed
+3.14,5,3,2,10,5,10,59,19.4,BS Computer Science,AI,Placed
+2.29,2,3,1,5,10,9,70,4.9,BS Software Engineering,Networking,Placed
+3.89,0,0,2,10,9,7,82,5.0,BS Cyber Security,Web Development,Placed
+2.6,0,3,3,1,1,4,85,2.8,BS IT,AI,Not Placed
+3.16,5,3,2,8,4,2,75,17.2,BS Software Engineering,AI,Placed
+3.4,0,2,1,6,8,9,59,4.5,BS Computer Science,Networking,Not Placed
+3.3,4,1,1,3,6,8,91,10.1,BS Software Engineering,Web Development,Placed
+3.88,2,1,4,3,3,3,98,19.8,BS Software Engineering,AI,Not Placed
+2.3,5,3,0,8,6,6,95,0.2,BS Computer Science,Networking,Placed
+3.02,0,0,1,7,9,7,89,11.1,BS Computer Science,AI,Not Placed
+2.81,6,3,5,7,3,5,73,10.2,BS Software Engineering,AI,Placed
+2.95,4,3,0,1,8,10,95,16.1,BS Computer Science,AI,Placed
+2.24,3,2,2,6,8,2,77,7.1,BS IT,Networking,Not Placed
+2.27,1,1,1,10,9,3,61,8.2,BS Computer Science,Cyber Security,Not Placed
+2.56,6,2,0,1,3,1,94,3.4,BS Cyber Security,Web Development,Not Placed
+2.61,2,0,2,5,3,7,69,14.8,BS Software Engineering,Web Development,Not Placed
+2.86,3,3,3,5,6,7,98,15.7,BS Cyber Security,Web Development,Placed
+3.22,2,1,1,9,6,10,71,2.7,BS Computer Science,Web Development,Placed
+3.27,1,0,0,3,5,6,94,7.9,BS Computer Science,Data Science,Not Placed
+2.82,2,3,0,5,8,2,79,17.9,BS Software Engineering,Web Development,Placed
+2.82,1,2,3,8,8,5,76,0.1,BS Software Engineering,Data Science,Placed
+2.44,0,2,5,1,3,1,68,6.0,BS Cyber Security,Cyber Security,Not Placed
+3.18,2,0,1,9,8,7,93,11.1,BS Cyber Security,Cyber Security,Placed
+2.63,0,3,1,9,3,7,57,6.7,BS Cyber Security,Networking,Not Placed
+2.07,2,2,2,8,5,9,76,5.4,BS Computer Science,Data Science,Not Placed
+2.84,6,3,2,7,1,4,71,9.2,BS IT,Cyber Security,Placed
+2.95,1,3,1,8,4,4,79,3.6,BS Cyber Security,Data Science,Not Placed
+2.45,0,0,0,8,10,1,66,10.6,BS Software Engineering,Web Development,Not Placed
+3.14,0,0,3,10,5,5,85,14.1,BS Cyber Security,AI,Not Placed
+3.13,3,3,2,5,8,5,72,11.5,BS Software Engineering,AI,Placed
+3.4,1,2,2,5,2,8,63,1.9,BS Computer Science,Cyber Security,Not Placed
+3.3,3,1,1,7,7,8,64,16.9,BS IT,Networking,Placed
+3.3,0,1,5,2,4,2,87,3.5,BS Cyber Security,Web Development,Not Placed
+2.63,2,2,3,9,8,3,67,15.3,BS Software Engineering,Web Development,Not Placed
+3.57,2,3,2,8,10,6,69,7.2,BS Computer Science,Web Development,Placed
+3.1,3,0,1,7,6,4,83,15.7,BS Computer Science,Cyber Security,Not Placed
+2.86,3,2,4,4,2,1,70,4.1,BS Cyber Security,Data Science,Not Placed
+3.25,5,3,5,4,5,9,72,3.7,BS Cyber Security,Cyber Security,Placed
+2.72,3,1,0,5,2,8,66,9.9,BS Cyber Security,Web Development,Not Placed
+3.03,5,1,5,7,5,6,70,0.7,BS Computer Science,Networking,Placed
